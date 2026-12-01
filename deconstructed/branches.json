@@ -1,0 +1,3136 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "nama_ops": "MALANG JAKARTA",
+      "new_code_store": "MLGJAK",
+      "no_code": "1016",
+      "latitude-longitude": "-7.962911600000001, 112.6237069",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 2,
+      "nama_ops": "BATU W.R SUPRATMAN",
+      "new_code_store": "BTUSUP",
+      "no_code": "1032",
+      "latitude-longitude": "-7.8731694, 112.5251471",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 3,
+      "nama_ops": "MALANG RONGGOWARSITO",
+      "new_code_store": "MLGRON",
+      "no_code": "1036",
+      "latitude-longitude": "-7.975900561377643, 112.6362186670303",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 4,
+      "nama_ops": "MALANG S SUPRIADI",
+      "new_code_store": "MLGSUP",
+      "no_code": "1043",
+      "latitude-longitude": "-7.998523021365591, 112.61862399502608",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 5,
+      "nama_ops": "MALANG RAYA TLOGOMAS",
+      "new_code_store": "MLGTLO",
+      "no_code": "1051",
+      "latitude-longitude": "-7.9345049, 112.6044573",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 6,
+      "nama_ops": "MALANG RAYA MONDOROKO",
+      "new_code_store": "MLGMON",
+      "no_code": "1052",
+      "latitude-longitude": "-7.9001902, 112.6627503",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 7,
+      "nama_ops": "MALANG DIRGANTARA",
+      "new_code_store": "MLGDIR",
+      "no_code": "1106",
+      "latitude-longitude": "-7.9812603, 112.653789",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 8,
+      "nama_ops": "MALANG SOEKARNO HATTA",
+      "new_code_store": "MLGSOE",
+      "no_code": "1209",
+      "latitude-longitude": "-7.938112500000001, 112.6280156",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 9,
+      "nama_ops": "MALANG PANGLIMA SUDIRMAN",
+      "new_code_store": "KPNSUD",
+      "no_code": "1314",
+      "latitude-longitude": "-8.1135809, 112.5759149",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 10,
+      "nama_ops": "JAKSEL TEBET",
+      "new_code_store": "KYBTEB",
+      "no_code": "1056",
+      "latitude-longitude": "-6.228984, 106.8537757",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 11,
+      "nama_ops": "JAKSEL KESEHATAN RAYA",
+      "new_code_store": "KYBKES",
+      "no_code": "1080",
+      "latitude-longitude": "-6.2709182, 106.759439",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 12,
+      "nama_ops": "JAKTIM BOULEVARD GARDEN CITY",
+      "new_code_store": "CKGBOU",
+      "no_code": "1097",
+      "latitude-longitude": "-6.1759833, 106.9558099",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 13,
+      "nama_ops": "JAKUT DANAU SUNTER UTARA",
+      "new_code_store": "TJPDAN",
+      "no_code": "1127",
+      "latitude-longitude": "-6.1397631, 106.860511",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 14,
+      "nama_ops": "JAKTIM PAHLAWAN REVOLUSI",
+      "new_code_store": "CKGPAH",
+      "no_code": "1137",
+      "latitude-longitude": "-6.2371472, 106.8986011",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 15,
+      "nama_ops": "JAKPUS CEMPAKA PUTIH TIMUR",
+      "new_code_store": "TNACEM",
+      "no_code": "1152",
+      "latitude-longitude": "-6.176368, 106.8700151",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 16,
+      "nama_ops": "JAKBAR RAYA DAAN MOGOT",
+      "new_code_store": "GGPDAA",
+      "no_code": "1151",
+      "latitude-longitude": "-6.165526296672909, 106.7850601673126",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 17,
+      "nama_ops": "JAKSEL FATMAWATI RAYA",
+      "new_code_store": "KYBFAT",
+      "no_code": "1159",
+      "latitude-longitude": "-6.285528199999999, 106.7956539",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 18,
+      "nama_ops": "JAKPUS RAYA MANGGA BESAR",
+      "new_code_store": "TNAMAN",
+      "no_code": "1164",
+      "latitude-longitude": "-6.148474999999999, 106.8282967",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 19,
+      "nama_ops": "JAKBAR PANJANG",
+      "new_code_store": "GGPPAN",
+      "no_code": "1166",
+      "latitude-longitude": "-6.187640400000001, 106.7683949",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 20,
+      "nama_ops": "JAKTIM RADEN INTAN",
+      "new_code_store": "CKGINT",
+      "no_code": "1160",
+      "latitude-longitude": "-6.2288218, 106.9226575",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 21,
+      "nama_ops": "JAKSEL AMPERA RAYA",
+      "new_code_store": "KYBAMP",
+      "no_code": "1172",
+      "latitude-longitude": "-6.2890541, 106.8180289",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 22,
+      "nama_ops": "JAKSEL KEMANG RAYA",
+      "new_code_store": "KYBKEM",
+      "no_code": "1165",
+      "latitude-longitude": "-6.2625874, 106.8157762",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 23,
+      "nama_ops": "JAKSEL RAYA CILANDAK",
+      "new_code_store": "KYBCIL",
+      "no_code": "1182",
+      "latitude-longitude": "-6.305384500000001, 106.8141038",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 24,
+      "nama_ops": "JAKTIM BINA MARGA",
+      "new_code_store": "CKGBIN",
+      "no_code": "1145",
+      "latitude-longitude": "-6.329891, 106.8881914",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 25,
+      "nama_ops": "JAKUT GUNUNG SAHARI RAYA",
+      "new_code_store": "TJPGUN",
+      "no_code": "1175",
+      "latitude-longitude": "-6.131594192622094, 106.8312907218933",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 26,
+      "nama_ops": "JAKBAR TOMANG KEL. JATIPULO",
+      "new_code_store": "GGPJAT",
+      "no_code": "1213",
+      "latitude-longitude": "-6.1759275,106.5136054",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 27,
+      "nama_ops": "JAKPUS PROKLAMASI",
+      "new_code_store": "TNAPRO",
+      "no_code": "1221",
+      "latitude-longitude": "-6.2021875, 106.8501875",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 28,
+      "nama_ops": "JAKTIM RAYA PULO GEBANG",
+      "new_code_store": "CKGPUL",
+      "no_code": "1226",
+      "latitude-longitude": "-6.2015158, 106.9556564",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 29,
+      "nama_ops": "JAKSEL LENTENG AGUNG",
+      "new_code_store": "KYBLEN",
+      "no_code": "1161",
+      "latitude-longitude": "-6.329265169381961, 106.8345791101455",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 30,
+      "nama_ops": "JAKPUS BENDUNGAN HILIR",
+      "new_code_store": "TNABEN",
+      "no_code": "1204",
+      "latitude-longitude": "-6.208757764193913, 106.8116815389783",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 31,
+      "nama_ops": "JAKTIM RAYA CONDET",
+      "new_code_store": "CKGCON",
+      "no_code": "1243",
+      "latitude-longitude": "-6.292985, 106.855736",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 32,
+      "nama_ops": "JAKUT BOULEVARD RAYA",
+      "new_code_store": "TJPBOU",
+      "no_code": "1238",
+      "latitude-longitude": "-6.175964, 106.895508",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 33,
+      "nama_ops": "JAKBAR PETA UTARA",
+      "new_code_store": "GGPPET",
+      "no_code": "1267",
+      "latitude-longitude": "-6.1322375, 106.7032031",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 34,
+      "nama_ops": "JAKPUS AIPDA KS TUBUN",
+      "new_code_store": "TNATUB",
+      "no_code": "1296",
+      "latitude-longitude": "-6.200212855504689, 106.8006961047649",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 35,
+      "nama_ops": "JAKUT PLUMPANG SEMPER RAYA",
+      "new_code_store": "TJPPLU",
+      "no_code": "1357",
+      "latitude-longitude": "-6.130534879,106.9121838",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 36,
+      "nama_ops": "JAKBAR JOGLO RAYA",
+      "new_code_store": "GGPJOG",
+      "no_code": "1368",
+      "latitude-longitude": "-6.214921324,106.7377542",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 37,
+      "nama_ops": "SURABAYA AMBENGAN",
+      "new_code_store": "SBYAMB",
+      "no_code": "1020",
+      "latitude-longitude": "-7.255741, 112.7492805",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 38,
+      "nama_ops": "SURABAYA RAYA MENGANTI",
+      "new_code_store": "SBYMEN",
+      "no_code": "1028",
+      "latitude-longitude": "-7.3111971, 112.6832142",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 39,
+      "nama_ops": "SURABAYA MANYAR",
+      "new_code_store": "SBYMAN",
+      "no_code": "1037",
+      "latitude-longitude": "-7.281241431932075, 112.7717185020446",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 40,
+      "nama_ops": "SURABAYA DR IR H SOEKARNO",
+      "new_code_store": "SBYSOE",
+      "no_code": "1044",
+      "latitude-longitude": "-7.3197606, 112.7811491",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 41,
+      "nama_ops": "SURABAYA MARGOREJO",
+      "new_code_store": "SBYMAR",
+      "no_code": "1050",
+      "latitude-longitude": "-7.317325419534549, 112.7475859969854",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 42,
+      "nama_ops": "SURABAYA MAYJEN SUNGKONO",
+      "new_code_store": "SBYSUN",
+      "no_code": "1057",
+      "latitude-longitude": "-7.2899928, 112.7132122",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 43,
+      "nama_ops": "SURABAYA KENJERAN",
+      "new_code_store": "SBYKEN",
+      "no_code": "1065",
+      "latitude-longitude": "-7.2464019, 112.775356",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 44,
+      "nama_ops": "SURABAYA AHMAD YANI",
+      "new_code_store": "SBYAHM",
+      "no_code": "1077",
+      "latitude-longitude": "-7.330829500000001, 112.7303846",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 45,
+      "nama_ops": "SURABAYA TANDES",
+      "new_code_store": "SBYTAN",
+      "no_code": "1083",
+      "latitude-longitude": "-7.257673199999999, 112.672202",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 46,
+      "nama_ops": "SURABAYA KENJERAN KEL. RANGKAH",
+      "new_code_store": "SBYRAN",
+      "no_code": "1123",
+      "latitude-longitude": "-7.243355623547647, 112.7624745937827",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 47,
+      "nama_ops": "SURABAYA BUNG TOMO",
+      "new_code_store": "SBYBUN",
+      "no_code": "1131",
+      "latitude-longitude": "-7.2893764, 112.7447526",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 48,
+      "nama_ops": "SURABAYA MULYOREJO",
+      "new_code_store": "SBYMUL",
+      "no_code": "1125",
+      "latitude-longitude": "-7.2650568, 112.7826009",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 49,
+      "nama_ops": "TULUNGAGUNG TEUKU UMAR",
+      "new_code_store": "TLGTEU",
+      "no_code": "1001",
+      "latitude-longitude": "-8.063914287742735, 111.9075536727905",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 50,
+      "nama_ops": "MADIUN KAPTEN SAPUTRA",
+      "new_code_store": "MADSAP",
+      "no_code": "1002",
+      "latitude-longitude": "-7.635605356814379, 111.5283107757568",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 51,
+      "nama_ops": "MOJOKERTO JENDRAL SUDIRMAN",
+      "new_code_store": "MJKSUD",
+      "no_code": "1003",
+      "latitude-longitude": "-7.469698599999998, 112.4346346",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 52,
+      "nama_ops": "KEDIRI JOYOBOYO",
+      "new_code_store": "KDRJOY",
+      "no_code": "1004",
+      "latitude-longitude": "-7.817531799999999, 112.0263904",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 53,
+      "nama_ops": "SLEMAN BABARSARI",
+      "new_code_store": "SMNBAB",
+      "no_code": "1006",
+      "latitude-longitude": "-7.779548, 110.4152316",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 54,
+      "nama_ops": "PONOROGO DIPONEGORO",
+      "new_code_store": "PNGDIP",
+      "no_code": "1007",
+      "latitude-longitude": "-7.865199181448054, 111.465139389038",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 55,
+      "nama_ops": "PASURUAN SOEKARNO HATTA",
+      "new_code_store": "PSNSOE",
+      "no_code": "1070",
+      "latitude-longitude": "-7.637519419462869, 112.9052281379699",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 56,
+      "nama_ops": "JOMBANG URIP SUMOHARJO",
+      "new_code_store": "JBGURI",
+      "no_code": "1011",
+      "latitude-longitude": "-7.544518004987152, 112.2353410720825",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 57,
+      "nama_ops": "NGAWI DIPONEGORO",
+      "new_code_store": "NGWDIP",
+      "no_code": "1013",
+      "latitude-longitude": "-7.396796721378452, 111.4485204219818",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 58,
+      "nama_ops": "SUKOHARJO IR SOEKARNO",
+      "new_code_store": "SKHSOE",
+      "no_code": "1015",
+      "latitude-longitude": "-7.607736499999999, 110.8117221",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 59,
+      "nama_ops": "YOGYAKARTA TAMAN SISWA",
+      "new_code_store": "YYKTAM",
+      "no_code": "1018",
+      "latitude-longitude": "-7.8046117, 110.3782201",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 60,
+      "nama_ops": "PROBOLINGGO SUROYO",
+      "new_code_store": "PBLSUR",
+      "no_code": "1019",
+      "latitude-longitude": "-7.750320299999999, 113.2154601",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 61,
+      "nama_ops": "YOGYAKARTA KRASAK TIMUR",
+      "new_code_store": "YYKKRA",
+      "no_code": "1022",
+      "latitude-longitude": "-7.788535700000001, 110.3751532",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 62,
+      "nama_ops": "SURAKARTA ADI SUCIPTO",
+      "new_code_store": "SKTADI",
+      "no_code": "1023",
+      "latitude-longitude": "-7.544060658547854, 110.7704257965087",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 63,
+      "nama_ops": "SLEMAN NGAPAK",
+      "new_code_store": "SMNNGA",
+      "no_code": "1024",
+      "latitude-longitude": "-7.778392012378162, 110.337678194046",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 64,
+      "nama_ops": "TUBAN BASUKI RACHMAD",
+      "new_code_store": "TBNBAS",
+      "no_code": "1025",
+      "latitude-longitude": "-6.899972999999998, 112.0623938",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 65,
+      "nama_ops": "SIDOARJO TEUKU UMAR",
+      "new_code_store": "SDATEU",
+      "no_code": "1026",
+      "latitude-longitude": "-7.450454044981143, 112.7156281471252",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 66,
+      "nama_ops": "SEMARANG SETIABUDI",
+      "new_code_store": "SMGSET",
+      "no_code": "1027",
+      "latitude-longitude": "-7.047372370252769, 110.4207988455891",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 67,
+      "nama_ops": "BANDUNG SETIABUDI",
+      "new_code_store": "BDGSET",
+      "no_code": "1030",
+      "latitude-longitude": "-6.86619, 107.593932",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 68,
+      "nama_ops": "GRESIK PANGLIMA SUDIRMAN",
+      "new_code_store": "GSKSUD",
+      "no_code": "1031",
+      "latitude-longitude": "-7.168944438913197, 112.6545556555782",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 69,
+      "nama_ops": "MAGELANG TIDAR",
+      "new_code_store": "MGGTID",
+      "no_code": "1034",
+      "latitude-longitude": "-7.4861027, 110.2161882",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 70,
+      "nama_ops": "SEMARANG PROF HAMKA",
+      "new_code_store": "SMGHAM",
+      "no_code": "1033",
+      "latitude-longitude": "-7.001789315594772, 110.3416411578655",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 71,
+      "nama_ops": "TEGAL KAPTEN SUDIBYO",
+      "new_code_store": "TGLSUD",
+      "no_code": "1035",
+      "latitude-longitude": "-6.8749365, 109.1272209",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 72,
+      "nama_ops": "SEMARANG BRIGJEN SUDIARTO",
+      "new_code_store": "SMGSUD",
+      "no_code": "1038",
+      "latitude-longitude": "-7.0084218, 110.4643713",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 73,
+      "nama_ops": "BANYUMAS DR SOEPARNO",
+      "new_code_store": "PWTSOE",
+      "no_code": "1039",
+      "latitude-longitude": "-7.414144299999998, 109.2539295",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 74,
+      "nama_ops": "SEMARANG PAMULARSIH",
+      "new_code_store": "SMGPAM",
+      "no_code": "1040",
+      "latitude-longitude": "-6.9878383, 110.3872871",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 75,
+      "nama_ops": "BANDUNG DIPATI UKUR",
+      "new_code_store": "BDGUKU",
+      "no_code": "1041",
+      "latitude-longitude": "-6.8979639, 107.6136012",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 76,
+      "nama_ops": "BANDUNG PASIR KALIKI",
+      "new_code_store": "BDGPAS",
+      "no_code": "1046",
+      "latitude-longitude": "-6.901375, 107.5972112",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 77,
+      "nama_ops": "SEMARANG SUKUN RAYA",
+      "new_code_store": "SMGSUK",
+      "no_code": "1045",
+      "latitude-longitude": "-7.065025299999999, 110.4153863",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 78,
+      "nama_ops": "KARAWANG GALUH MAS RAYA",
+      "new_code_store": "KWGGAL",
+      "no_code": "1042",
+      "latitude-longitude": "-6.318700256832082, 107.291761636734",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 79,
+      "nama_ops": "SURAKARTA SLAMET RIYADI",
+      "new_code_store": "SKTSLA",
+      "no_code": "1048",
+      "latitude-longitude": "-7.5660284, 110.773488",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 80,
+      "nama_ops": "DEPOK MARGONDA",
+      "new_code_store": "DPKMAR",
+      "no_code": "1049",
+      "latitude-longitude": "-6.396960699999999, 106.8214533",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 81,
+      "nama_ops": "SURAKARTA JENDRAL URIP SUMOHAR",
+      "new_code_store": "SKTURI",
+      "no_code": "1054",
+      "latitude-longitude": "-7.561832997958819, 110.8358716964721",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 82,
+      "nama_ops": "BOGOR RAYA PADJAJARAN",
+      "new_code_store": "BGRPAD",
+      "no_code": "1053",
+      "latitude-longitude": "-6.583235299999999, 106.8058375",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 83,
+      "nama_ops": "SLEMAN MAGELANG",
+      "new_code_store": "SMNMAG",
+      "no_code": "1055",
+      "latitude-longitude": "-7.7520853, 110.3624444",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 84,
+      "nama_ops": "SLEMAN AFFANDI",
+      "new_code_store": "SMNAFF",
+      "no_code": "1068",
+      "latitude-longitude": "-7.7637541, 110.3933552",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 85,
+      "nama_ops": "BEKASI JUANDA",
+      "new_code_store": "BKSJUA",
+      "no_code": "1059",
+      "latitude-longitude": "-6.2431204, 107.0056839",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 86,
+      "nama_ops": "BANDUNG DAGO",
+      "new_code_store": "BDGDAG",
+      "no_code": "1058",
+      "latitude-longitude": "-6.8888519, 107.6133551",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 87,
+      "nama_ops": "SIDOARJO PABEAN RAYA",
+      "new_code_store": "SDAPAB",
+      "no_code": "1061",
+      "latitude-longitude": "-7.367797663988094, 112.7635753154754",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 88,
+      "nama_ops": "BEKASI M.H. THAMRIN",
+      "new_code_store": "CKRTHA",
+      "no_code": "1060",
+      "latitude-longitude": "-6.329587099999999, 107.1303336",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 89,
+      "nama_ops": "BEKASI RAYA JATIWARINGIN",
+      "new_code_store": "BKSJAT",
+      "no_code": "1062",
+      "latitude-longitude": "-6.280022300000001, 106.9132744",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 90,
+      "nama_ops": "BANDUNG GATOT SUBROTO",
+      "new_code_store": "BDGGAT",
+      "no_code": "1066",
+      "latitude-longitude": "-6.924891499999999, 107.6279437",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 91,
+      "nama_ops": "YOGYAKARTA SONOSEWU",
+      "new_code_store": "YYKSON",
+      "no_code": "1064",
+      "latitude-longitude": "-7.807515499999998, 110.3470482",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 92,
+      "nama_ops": "DEPOK KOMJEN POL JASIN",
+      "new_code_store": "DPKJAS",
+      "no_code": "1073",
+      "latitude-longitude": "-6.355801799999999, 106.8531058",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 93,
+      "nama_ops": "BOGOR RAYA TAJUR",
+      "new_code_store": "BGRTAJ",
+      "no_code": "1074",
+      "latitude-longitude": "-6.6361646, 106.8291675",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 94,
+      "nama_ops": "BANDUNG BUAH BATU",
+      "new_code_store": "BDGBUA",
+      "no_code": "1069",
+      "latitude-longitude": "-6.947843000000001, 107.633751",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 95,
+      "nama_ops": "GRESIK SUMATRA",
+      "new_code_store": "GSKSUM",
+      "no_code": "1076",
+      "latitude-longitude": "-7.158603963829029, 112.6172769069671",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 96,
+      "nama_ops": "BEKASI BINTARA",
+      "new_code_store": "BKSBIN",
+      "no_code": "1072",
+      "latitude-longitude": "-6.2328217, 106.9655408",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 97,
+      "nama_ops": "PURWAKARTA TAMAN PAHLAWAN",
+      "new_code_store": "PWKTAM",
+      "no_code": "1071",
+      "latitude-longitude": "-6.539770109723787, 107.4421437084674",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 98,
+      "nama_ops": "BOGOR SAPTADJI HADIPRAWIRA",
+      "new_code_store": "BGRSAP",
+      "no_code": "1079",
+      "latitude-longitude": "-6.564710600000001, 106.7632488",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 99,
+      "nama_ops": "BEKASI PERUM GOLDEN CITY",
+      "new_code_store": "BKSGOL",
+      "no_code": "1084",
+      "latitude-longitude": "-6.208495699999999, 107.0223931",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 100,
+      "nama_ops": "BANDUNG A.H. NASUTION",
+      "new_code_store": "BDGNAS",
+      "no_code": "1078",
+      "latitude-longitude": "-6.924792799999999, 107.7106413",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 101,
+      "nama_ops": "TANGSEL RAYA PUSPITEK",
+      "new_code_store": "CPTPUS",
+      "no_code": "1081",
+      "latitude-longitude": "-6.347038154298929, 106.7066913843154",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 102,
+      "nama_ops": "BANDUNG TAMAN KOPO INDAH",
+      "new_code_store": "SORTAM",
+      "no_code": "1082",
+      "latitude-longitude": "-6.963445800000001, 107.5616241",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 103,
+      "nama_ops": "SIDOARJO RAYA PONTI",
+      "new_code_store": "SDAPON",
+      "no_code": "1088",
+      "latitude-longitude": "-7.445300400000001, 112.704955",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 104,
+      "nama_ops": "CILACAP S.PARMAN",
+      "new_code_store": "CLPPAR",
+      "no_code": "1087",
+      "latitude-longitude": "-7.723697499999999, 109.013197",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 105,
+      "nama_ops": "SIDOARJO RAYA GELAM",
+      "new_code_store": "SDAGEL",
+      "no_code": "1086",
+      "latitude-longitude": "-7.4821635, 112.7130322",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 106,
+      "nama_ops": "CIREBON PEMUDA RAYA",
+      "new_code_store": "CBNPEM",
+      "no_code": "1085",
+      "latitude-longitude": "-6.7318028, 108.5407665",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 107,
+      "nama_ops": "TANGERANG K.H. HASYIM ASHARI",
+      "new_code_store": "TNGHAS",
+      "no_code": "1095",
+      "latitude-longitude": "-6.187542499999999, 106.6623565",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 108,
+      "nama_ops": "BOJONEGORO TEUKU UMAR",
+      "new_code_store": "BJNTEU",
+      "no_code": "1093",
+      "latitude-longitude": "-7.1526955, 111.8871216",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 109,
+      "nama_ops": "SIDOARJO TAMAN ATHENA",
+      "new_code_store": "SDATAM",
+      "no_code": "1099",
+      "latitude-longitude": "-7.3948237, 112.7311082",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 110,
+      "nama_ops": "BEKASI BANTAR GEBANG SETU",
+      "new_code_store": "BKSBAN",
+      "no_code": "1109",
+      "latitude-longitude": "-6.320937499999999, 107.0191875",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 111,
+      "nama_ops": "CIMAHI JEND. H. AMIR MACHMUD",
+      "new_code_store": "CMHAMI",
+      "no_code": "1096",
+      "latitude-longitude": "-6.8864258, 107.5546352",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 112,
+      "nama_ops": "BOGOR R.E. ABDULLAH",
+      "new_code_store": "BGRABD",
+      "no_code": "1100",
+      "latitude-longitude": "-6.596624764868955, 106.7790788412094",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 113,
+      "nama_ops": "KARAWANG JENDRAL AHMAD YANI",
+      "new_code_store": "KWGAHM",
+      "no_code": "1094",
+      "latitude-longitude": "-6.401678, 107.446717",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 114,
+      "nama_ops": "SIDOARJO MAYJEN BAMBANG YUWON",
+      "new_code_store": "SDABAM",
+      "no_code": "1101",
+      "latitude-longitude": "-7.411829500000001, 112.5727764",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 115,
+      "nama_ops": "KEDIRI URIP SUMOHARJO",
+      "new_code_store": "KDRURI",
+      "no_code": "1102",
+      "latitude-longitude": "-7.832400164344115, 112.009402513504",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 116,
+      "nama_ops": "TANGSEL CIATER RAYA",
+      "new_code_store": "CPTCIA",
+      "no_code": "1090",
+      "latitude-longitude": "-6.314424111780468, 106.6985750198364",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 117,
+      "nama_ops": "CIANJUR SUROSO",
+      "new_code_store": "CJRSUR",
+      "no_code": "1103",
+      "latitude-longitude": "-6.81888085685009, 107.1414741128683",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 118,
+      "nama_ops": "DEPOK RAYA BOJONGSARI",
+      "new_code_store": "DPKBOJ",
+      "no_code": "1104",
+      "latitude-longitude": "-6.400649, 106.7421884",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 119,
+      "nama_ops": "DEPOK RAYA SAWANGAN",
+      "new_code_store": "DPKSAW",
+      "no_code": "1092",
+      "latitude-longitude": "-6.394079499999999, 106.7898831",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 120,
+      "nama_ops": "BOGOR SHOLEH ISKANDAR",
+      "new_code_store": "BGRSHO",
+      "no_code": "1112",
+      "latitude-longitude": "-6.562570999999999, 106.7999879",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 121,
+      "nama_ops": "SEMARANG DIPONEGORO",
+      "new_code_store": "UNRDIP",
+      "no_code": "1111",
+      "latitude-longitude": "-7.148009099999999, 110.4081365",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 122,
+      "nama_ops": "KEDIRI RAYA KEDIRI PARE",
+      "new_code_store": "KDRKED",
+      "no_code": "1107",
+      "latitude-longitude": "-7.762085092263949, 112.1808171272277",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 123,
+      "nama_ops": "BANDUNG SUMATERA",
+      "new_code_store": "BDGSUM",
+      "no_code": "1110",
+      "latitude-longitude": "-6.917596100000001, 107.6129776",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 124,
+      "nama_ops": "KUDUS H.M. SUBCHAN",
+      "new_code_store": "KDSSUB",
+      "no_code": "1120",
+      "latitude-longitude": "-6.8071785, 110.8282002",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 125,
+      "nama_ops": "BANDUNG PETA",
+      "new_code_store": "BDGPET",
+      "no_code": "1115",
+      "latitude-longitude": "-6.932717299999999, 107.590144",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 126,
+      "nama_ops": "PAMEKASAN JOKOTOLE",
+      "new_code_store": "PMKJOK",
+      "no_code": "1116",
+      "latitude-longitude": "-7.160898, 113.484197",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 127,
+      "nama_ops": "BEKASI WIBAWA MUKTI",
+      "new_code_store": "BKSWIB",
+      "no_code": "1108",
+      "latitude-longitude": "-6.3077022, 106.9551608",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 128,
+      "nama_ops": "SEMARANG IMAM BONJOL",
+      "new_code_store": "SMGIMA",
+      "no_code": "1121",
+      "latitude-longitude": "-6.977618200000001, 110.4123006",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 129,
+      "nama_ops": "KLATEN MAYOR KUSMANTO",
+      "new_code_store": "KLNKUS",
+      "no_code": "1119",
+      "latitude-longitude": "-7.694852244629518, 110.6003093719482",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 130,
+      "nama_ops": "CIMAHI RAYA BARAT",
+      "new_code_store": "CMHBAR",
+      "no_code": "1124",
+      "latitude-longitude": "-6.8700605, 107.5358051",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 131,
+      "nama_ops": "SEMARANG SOEKARNO HATTA",
+      "new_code_store": "SMGSOE",
+      "no_code": "1114",
+      "latitude-longitude": "-6.980391899999999, 110.4519173",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 132,
+      "nama_ops": "BEKASI TARUM BARAT",
+      "new_code_store": "CKRTAR",
+      "no_code": "1129",
+      "latitude-longitude": "-6.309705382053502, 107.1654081344604",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 133,
+      "nama_ops": "KARAWANG TUPAREV",
+      "new_code_store": "KWGTUP",
+      "no_code": "1134",
+      "latitude-longitude": "-6.310467846378568, 107.3153114318847",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 134,
+      "nama_ops": "BANDUNG RAYA KOPO",
+      "new_code_store": "SORKOP",
+      "no_code": "1133",
+      "latitude-longitude": "-6.967430999999999, 107.5753503",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 135,
+      "nama_ops": "BANDUNG BARAT RAYA LEMBANG",
+      "new_code_store": "NPHLEM",
+      "no_code": "1135",
+      "latitude-longitude": "-6.8150917, 107.6139365",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 136,
+      "nama_ops": "MAKASSAR TUN ABDUL RAZAK",
+      "new_code_store": "MKSTUN",
+      "no_code": "1122",
+      "latitude-longitude": "-5.1801992, 119.465495",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 137,
+      "nama_ops": "BOGOR RAYA CIBUNGBULANG",
+      "new_code_store": "CBICIB",
+      "no_code": "1128",
+      "latitude-longitude": "-6.569910900000001, 106.7392752",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 138,
+      "nama_ops": "MAKASSAR AHMAD YANI",
+      "new_code_store": "MKSAHM",
+      "no_code": "1136",
+      "latitude-longitude": "-5.133486, 119.4133038",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 139,
+      "nama_ops": "BEKASI ALTERNATIF CIBUBUR",
+      "new_code_store": "BKSALT",
+      "no_code": "1140",
+      "latitude-longitude": "-6.381931879879104, 106.9283974170684",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 140,
+      "nama_ops": "TANGERANG RADEN SALEH",
+      "new_code_store": "TNGSAL",
+      "no_code": "1139",
+      "latitude-longitude": "-6.216873673202346, 106.7085421085357",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 141,
+      "nama_ops": "SIDOARJO IMAM BONJOL",
+      "new_code_store": "SDAIMA",
+      "no_code": "1141",
+      "latitude-longitude": "-7.356635898833394, 112.6931163668632",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 142,
+      "nama_ops": "SIDOARJO RAYA BRINGIN",
+      "new_code_store": "SDABRI",
+      "no_code": "1143",
+      "latitude-longitude": "-7.372706, 112.6506319",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 143,
+      "nama_ops": "CIAMIS JENDRAL AHMAD YANI",
+      "new_code_store": "CMSAHM",
+      "no_code": "1142",
+      "latitude-longitude": "-7.326039700000003, 108.3566014",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 144,
+      "nama_ops": "TASIKMALAYA SILIWANGI",
+      "new_code_store": "SPASIL",
+      "no_code": "1148",
+      "latitude-longitude": "-7.348800416690869, 108.219846189022",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 145,
+      "nama_ops": "SEMARANG WOLTER MONGINSIDI",
+      "new_code_store": "SMGWOL",
+      "no_code": "1150",
+      "latitude-longitude": "-6.989592999999999, 110.4734039",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 146,
+      "nama_ops": "LAMONGAN PANGLIMA SUDIRMAN",
+      "new_code_store": "LMGSUD",
+      "no_code": "1144",
+      "latitude-longitude": "-7.114391800000001, 112.426089",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 147,
+      "nama_ops": "BOGOR RAYA MAYOR OKING",
+      "new_code_store": "CBIMAY",
+      "no_code": "1156",
+      "latitude-longitude": "-6.4760294, 106.863728",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 148,
+      "nama_ops": "TANGERANG CILEDUG RAYA",
+      "new_code_store": "TNGCIL",
+      "no_code": "1063",
+      "latitude-longitude": "-6.236711576962584, 106.7442047595977",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 149,
+      "nama_ops": "TANGSEL ALAM SUTERA",
+      "new_code_store": "CPTALA",
+      "no_code": "1130",
+      "latitude-longitude": "-6.240316448842749, 106.6528540849685",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 150,
+      "nama_ops": "TANGERANG HARPA UTARA",
+      "new_code_store": "TGRHAR",
+      "no_code": "1154",
+      "latitude-longitude": "-6.240359109899983, 106.5238451957702",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 151,
+      "nama_ops": "PURBALINGGA MT. HARYONO",
+      "new_code_store": "PBGHAR",
+      "no_code": "1162",
+      "latitude-longitude": "-7.387107300000001, 109.3492889",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 152,
+      "nama_ops": "TANGSEL CIPUTAT JOMBANG",
+      "new_code_store": "CPTCIP",
+      "no_code": "1138",
+      "latitude-longitude": "-6.303077760289709, 106.7177152633667",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 153,
+      "nama_ops": "MAKASSAR PERINTIS KEMERDEKAAN",
+      "new_code_store": "MKSPER",
+      "no_code": "1153",
+      "latitude-longitude": "-5.141812600000001, 119.4887122",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 154,
+      "nama_ops": "MAKASSAR DR RATULANGI",
+      "new_code_store": "MKSRAT",
+      "no_code": "1170",
+      "latitude-longitude": "-5.155188262202373, 119.4159364700317",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 155,
+      "nama_ops": "BANDUNG TERUSAN PASIRKOJA",
+      "new_code_store": "BDGTER",
+      "no_code": "1168",
+      "latitude-longitude": "-6.930032199999999, 107.5765921",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 156,
+      "nama_ops": "BOGOR TEGAR BERIMAN",
+      "new_code_store": "CBITEG",
+      "no_code": "1117",
+      "latitude-longitude": "-6.48204688796853, 106.8296234043102",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 157,
+      "nama_ops": "MAKASSAR A.P. PETTARANI",
+      "new_code_store": "MKSPET",
+      "no_code": "1149",
+      "latitude-longitude": "-5.143038803426408, 119.4390571117401",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 158,
+      "nama_ops": "DEPOK RAYA PARUNG",
+      "new_code_store": "DPKPAR",
+      "no_code": "1155",
+      "latitude-longitude": "-6.4165474, 106.7341777",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 159,
+      "nama_ops": "TASIKMALAYA YUDANEGARA",
+      "new_code_store": "SPAYUD",
+      "no_code": "1158",
+      "latitude-longitude": "-7.326016399999997, 108.2187508",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 160,
+      "nama_ops": "BANDUNG BARAT RAYA CIBURIUY",
+      "new_code_store": "NPHCIB",
+      "no_code": "1178",
+      "latitude-longitude": "-6.8401264, 107.4787528",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 161,
+      "nama_ops": "TANGERANG RAYA KUTABUMI",
+      "new_code_store": "TGRKUT",
+      "no_code": "1177",
+      "latitude-longitude": "-6.1531313559609, 106.582703590393",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 162,
+      "nama_ops": "BANDUNG RAYA LASWI",
+      "new_code_store": "SORLAS",
+      "no_code": "1179",
+      "latitude-longitude": "-7.050476199999999, 107.7583711",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 163,
+      "nama_ops": "MAKASSAR POROS MAKASSAR",
+      "new_code_store": "MKSPOR",
+      "no_code": "1180",
+      "latitude-longitude": "-5.1163922, 119.5117033",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 164,
+      "nama_ops": "SUMEDANG RAYA JATINANGOR",
+      "new_code_store": "SMDJAT",
+      "no_code": "1181",
+      "latitude-longitude": "-6.9357536, 107.7656128",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 165,
+      "nama_ops": "SUMEDANG MAYOR ABDURRAHMAN",
+      "new_code_store": "SMDABD",
+      "no_code": "1183",
+      "latitude-longitude": "-6.839933899999999, 107.9265738",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 166,
+      "nama_ops": "TANGERANG MERDEKA",
+      "new_code_store": "TNGMER",
+      "no_code": "1186",
+      "latitude-longitude": "-6.183563511182249, 106.6194176673889",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 167,
+      "nama_ops": "BANJAR LAPANG BAKTI",
+      "new_code_store": "BJRLAP",
+      "no_code": "1185",
+      "latitude-longitude": "-7.369126363499708, 108.5344813764095",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 168,
+      "nama_ops": "BALIKPAPAN MT. HARYONO",
+      "new_code_store": "BPPHAR",
+      "no_code": "1176",
+      "latitude-longitude": "-1.260118883680548, 116.8638337031006",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 169,
+      "nama_ops": "BOGOR BATU TULIS",
+      "new_code_store": "BGRBAT",
+      "no_code": "1190",
+      "latitude-longitude": "-6.618612499999999, 106.8068594",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 170,
+      "nama_ops": "MAJALENGKA KH. ABDUL HALIM",
+      "new_code_store": "MJLABD",
+      "no_code": "1192",
+      "latitude-longitude": "-6.834242822834749, 108.223992884159",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 171,
+      "nama_ops": "JEPARA VETERAN",
+      "new_code_store": "JPAVET",
+      "no_code": "1194",
+      "latitude-longitude": "-6.59110532276189, 110.6636121869087",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 172,
+      "nama_ops": "PATI PEMUDA",
+      "new_code_store": "PTIPEM",
+      "no_code": "1191",
+      "latitude-longitude": "-6.753812480002287, 111.0423588675067",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 173,
+      "nama_ops": "MAKASSAR PENGAYOMAN",
+      "new_code_store": "MKSPEN",
+      "no_code": "1174",
+      "latitude-longitude": "-5.158235783792756, 119.4409668305332",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 174,
+      "nama_ops": "TANGSEL PONDOK BETUNG RAYA",
+      "new_code_store": "CPTPON",
+      "no_code": "1167",
+      "latitude-longitude": "-6.2601755, 106.7495454",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 175,
+      "nama_ops": "CIREBON TUPAREV",
+      "new_code_store": "SBRTUP",
+      "no_code": "1187",
+      "latitude-longitude": "-6.711048335278247, 108.5410098731517",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 176,
+      "nama_ops": "TANGSEL DR IR H. JUANDA",
+      "new_code_store": "CPTJUA",
+      "no_code": "1146",
+      "latitude-longitude": "-6.309673390518841, 106.7553788423538",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 177,
+      "nama_ops": "BANDUNG BOJONGSOANG",
+      "new_code_store": "SORBOJ",
+      "no_code": "1169",
+      "latitude-longitude": "-6.971087499999999, 107.6371094",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 178,
+      "nama_ops": "BOGOR RAYA CILEUNGSI",
+      "new_code_store": "CBICIL",
+      "no_code": "1203",
+      "latitude-longitude": "-6.406737499999999, 106.9752656",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 179,
+      "nama_ops": "SAMARINDA M. YAMIN",
+      "new_code_store": "SMRYAM",
+      "no_code": "1193",
+      "latitude-longitude": "-0.4605460588937006, 117.1502298741218",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 180,
+      "nama_ops": "MAKASSAR ALAUDIN",
+      "new_code_store": "MKSALA",
+      "no_code": "1195",
+      "latitude-longitude": "-5.1833521, 119.4403204",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 181,
+      "nama_ops": "TANGERANG HUSEIN SASTRANEGARA",
+      "new_code_store": "TNGHUS",
+      "no_code": "1202",
+      "latitude-longitude": "-6.142420599999999, 106.6822514",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 182,
+      "nama_ops": "BANDUNG MAGNA RAYA",
+      "new_code_store": "BDGMAG",
+      "no_code": "1201",
+      "latitude-longitude": "-6.9564625, 107.6876719",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 183,
+      "nama_ops": "SAMARINDA AHMAD YANI",
+      "new_code_store": "SMRAHM",
+      "no_code": "1206",
+      "latitude-longitude": "-0.4777504873091863, 117.1568970645448",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 184,
+      "nama_ops": "BEKASI CUT MUTIA",
+      "new_code_store": "BKSMUT",
+      "no_code": "1205",
+      "latitude-longitude": "-6.2613106, 106.9979429",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 185,
+      "nama_ops": "KEBUMEN HM SARBINI",
+      "new_code_store": "KBMSAR",
+      "no_code": "1208",
+      "latitude-longitude": "-7.6652875, 109.6537344",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 186,
+      "nama_ops": "WONOGIRI JEND. SUDIRMAN",
+      "new_code_store": "WNGSUD",
+      "no_code": "1210",
+      "latitude-longitude": "-7.821012000000001, 110.9219602",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 187,
+      "nama_ops": "BALIKPAPAN MULAWARMAN",
+      "new_code_store": "BPPMUL",
+      "no_code": "1173",
+      "latitude-longitude": "-1.247542286776875, 116.9363272134918",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 188,
+      "nama_ops": "TEGAL RAYA BANJARAN",
+      "new_code_store": "SLWBAN",
+      "no_code": "1231",
+      "latitude-longitude": "-6.965111995078584, 109.1388219594955",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 189,
+      "nama_ops": "KARAWANG RAYA TELAGASARI",
+      "new_code_store": "KWGTEL",
+      "no_code": "1211",
+      "latitude-longitude": "-6.3569875, 107.3787969",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 190,
+      "nama_ops": "BEKASI RAYA PEKAYON",
+      "new_code_store": "BKSPEK",
+      "no_code": "1214",
+      "latitude-longitude": "-6.285396899999999, 106.9684163",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 191,
+      "nama_ops": "PEMALANG JENDRAL SUDIRMAN",
+      "new_code_store": "PMLSUD",
+      "no_code": "1215",
+      "latitude-longitude": "-6.8896904, 109.3827722",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 192,
+      "nama_ops": "INDRAMAYU DI PANJAITAN",
+      "new_code_store": "IDMPAN",
+      "no_code": "1230",
+      "latitude-longitude": "-6.3346732, 108.3313024",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 193,
+      "nama_ops": "BANGKALAN NASIONAL",
+      "new_code_store": "BKLNAS",
+      "no_code": "1218",
+      "latitude-longitude": "-7.026251408223755, 112.7523974641607",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 194,
+      "nama_ops": "BONTANG IMAM BONJOL",
+      "new_code_store": "BONIMA",
+      "no_code": "1232",
+      "latitude-longitude": "0.1297798389061902, 117.4844176960479",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 195,
+      "nama_ops": "BOGOR RAYA PUNCAK GADOG",
+      "new_code_store": "CBIPUN",
+      "no_code": "1228",
+      "latitude-longitude": "-6.6588875, 106.8504219",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 196,
+      "nama_ops": "BEKASI JENDRAL SUDIRMAN",
+      "new_code_store": "BKSSUD",
+      "no_code": "1233",
+      "latitude-longitude": "-6.2306875, 106.9866406",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 197,
+      "nama_ops": "BULUKUMBA SAM RATULANGI",
+      "new_code_store": "BLKSAM",
+      "no_code": "1224",
+      "latitude-longitude": "-5.546019608544758, 120.1911700875929",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 198,
+      "nama_ops": "TANGERANG SIMPANG BITUNG",
+      "new_code_store": "TGRSIM",
+      "no_code": "1223",
+      "latitude-longitude": "-6.269668433724051, 106.5566258132457",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 199,
+      "nama_ops": "SUBANG OTISTA KEL. KARANGANYAR",
+      "new_code_store": "SNGKAR",
+      "no_code": "1240",
+      "latitude-longitude": "-6.5630625, 107.7678125",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 200,
+      "nama_ops": "TANGSEL DR SETIABUDI",
+      "new_code_store": "CPTSET",
+      "no_code": "1219",
+      "latitude-longitude": "-6.3471544, 106.7484165",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 201,
+      "nama_ops": "BEKASI R.E. MARTADINATA",
+      "new_code_store": "CKRMAR",
+      "no_code": "1239",
+      "latitude-longitude": "-6.261735911000153, 107.1426294779063",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 202,
+      "nama_ops": "TANGSEL KP DONGKAL",
+      "new_code_store": "CPTDON",
+      "no_code": "1207",
+      "latitude-longitude": "-6.242465, 106.666402",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 203,
+      "nama_ops": "KOTAWARINGIN BARAT ISKANDAR",
+      "new_code_store": "PBUISK",
+      "no_code": "1222",
+      "latitude-longitude": "-2.6938248, 111.6383915",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 204,
+      "nama_ops": "KOTAWARINGIN TIMUR BATU PIRUS",
+      "new_code_store": "SPTBAT",
+      "no_code": "1234",
+      "latitude-longitude": "-2.5418659, 112.9496321",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 205,
+      "nama_ops": "BANYUMAS GATOT SUBROTO",
+      "new_code_store": "PWTGAT",
+      "no_code": "1257",
+      "latitude-longitude": "-7.514495499999998, 109.2963359",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 206,
+      "nama_ops": "BEKASI RAYA JATIKRAMAT",
+      "new_code_store": "BKSJAI",
+      "no_code": "1189",
+      "latitude-longitude": "-6.287883, 106.942233",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 207,
+      "nama_ops": "TANGERANG RAYA BINONG",
+      "new_code_store": "TGRBIN",
+      "no_code": "1220",
+      "latitude-longitude": "-6.229500400000001, 106.5910134",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 208,
+      "nama_ops": "BANJARNEGARA LETJEND SUPRAPTO",
+      "new_code_store": "BNRSUP",
+      "no_code": "1258",
+      "latitude-longitude": "-7.399236800000001, 109.6894818",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 209,
+      "nama_ops": "MAKASSAR KP BULUROKENG",
+      "new_code_store": "MKSBUL",
+      "no_code": "1229",
+      "latitude-longitude": "-5.075912499999999, 119.5010781",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 210,
+      "nama_ops": "BEKASI RAYA HANKAM 2",
+      "new_code_store": "BKSHAN",
+      "no_code": "1254",
+      "latitude-longitude": "-6.316262, 106.924518",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 211,
+      "nama_ops": "PARE PARE BAU MASSEPE",
+      "new_code_store": "PREBAU",
+      "no_code": "1247",
+      "latitude-longitude": "-4.034072099999999, 119.6261804",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 212,
+      "nama_ops": "NGANJUK DIPONEGORO",
+      "new_code_store": "NJKDIP",
+      "no_code": "1242",
+      "latitude-longitude": "-7.6071518, 111.9041349",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 213,
+      "nama_ops": "SINGKAWANG P. DIPONEGORO",
+      "new_code_store": "SKWDIP",
+      "no_code": "1260",
+      "latitude-longitude": "0.897215888811782, 108.9788389205932",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 214,
+      "nama_ops": "MAROS POROS PALOPO",
+      "new_code_store": "MRSPOR",
+      "no_code": "1235",
+      "latitude-longitude": "-5.051794999999999, 119.545682",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 215,
+      "nama_ops": "SITUBONDO SUCIPTO",
+      "new_code_store": "SITSUC",
+      "no_code": "1241",
+      "latitude-longitude": "-7.703990500000001, 114.006463",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 216,
+      "nama_ops": "KENDARI AH NASUTION",
+      "new_code_store": "KDINAS",
+      "no_code": "1244",
+      "latitude-longitude": "-4.0015277, 122.5318495",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 217,
+      "nama_ops": "BEKASI SUKATANI",
+      "new_code_store": "CKRSUK",
+      "no_code": "1251",
+      "latitude-longitude": "-6.2155491, 107.167161",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 218,
+      "nama_ops": "BANJARMASIN HASAN BASRI",
+      "new_code_store": "BJMHAS",
+      "no_code": "1216",
+      "latitude-longitude": "-3.283863777542042, 114.5896768569946",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 219,
+      "nama_ops": "TANGERANG RAYA KAMPUNG MELAYU",
+      "new_code_store": "TGRKAM",
+      "no_code": "1263",
+      "latitude-longitude": "-6.071551, 106.6461053",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 220,
+      "nama_ops": "BOGOR RAYA BOGOR",
+      "new_code_store": "CBIBOG",
+      "no_code": "1245",
+      "latitude-longitude": "-6.527935500000001, 106.8305481",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 221,
+      "nama_ops": "PALOPO ANDI DJEMMA",
+      "new_code_store": "PLPAND",
+      "no_code": "1246",
+      "latitude-longitude": "-3.0031875, 120.1990156",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 222,
+      "nama_ops": "BOGOR KP PABUARAN",
+      "new_code_store": "CBIPAB",
+      "no_code": "1249",
+      "latitude-longitude": "-6.34923, 106.960066",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 223,
+      "nama_ops": "CIANJUR RAYA CIPANAS",
+      "new_code_store": "CJRCIP",
+      "no_code": "1274",
+      "latitude-longitude": "-6.720921724273321, 107.0327668636514",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 224,
+      "nama_ops": "BLORA MR. ISKANDAR",
+      "new_code_store": "BLAISK",
+      "no_code": "1265",
+      "latitude-longitude": "-6.972925800000001, 111.4123093",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 225,
+      "nama_ops": "MAMUJU JEND. SUDIRMAN",
+      "new_code_store": "MAMSUD",
+      "no_code": "1262",
+      "latitude-longitude": "-2.683146366153173, 118.8703267877925",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 226,
+      "nama_ops": "TANGSEL KAPTEN SOEBIJANTO",
+      "new_code_store": "CPTSOE",
+      "no_code": "1227",
+      "latitude-longitude": "-6.300816991416512, 106.6683250665664",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 227,
+      "nama_ops": "TEMANGGUNG JAMPIROSO",
+      "new_code_store": "TMGJAM",
+      "no_code": "1248",
+      "latitude-longitude": "-7.3155625, 110.1861875",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 228,
+      "nama_ops": "TANGERANG KP GELAM KULON",
+      "new_code_store": "TGRGEL",
+      "no_code": "1276",
+      "latitude-longitude": "-6.1708231, 106.5577427",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 229,
+      "nama_ops": "BLORA RANDUBLATUNG",
+      "new_code_store": "BLARAN",
+      "no_code": "1279",
+      "latitude-longitude": "-7.1546625, 111.5803281",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 230,
+      "nama_ops": "PALU SISINGAMANGARAJA",
+      "new_code_store": "PALSIS",
+      "no_code": "1255",
+      "latitude-longitude": "-0.8967533000000001, 119.8870376",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 231,
+      "nama_ops": "LUMAJANG PB. SUDIRMAN",
+      "new_code_store": "LMJSUD",
+      "no_code": "1269",
+      "latitude-longitude": "-8.1235337, 113.2269936",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 232,
+      "nama_ops": "MAGETAN MT HARYONO",
+      "new_code_store": "MGTHAR",
+      "no_code": "1280",
+      "latitude-longitude": "-7.648280399999998, 111.3273761",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 233,
+      "nama_ops": "TANAH BUMBU RAYA BATULICIN",
+      "new_code_store": "BLNBAT",
+      "no_code": "1289",
+      "latitude-longitude": "-3.4556489, 116.0001131",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 234,
+      "nama_ops": "PROBOLINGGO PATOKAN",
+      "new_code_store": "KRSPAT",
+      "no_code": "1298",
+      "latitude-longitude": "-7.760787499999999, 113.4205469",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 235,
+      "nama_ops": "BLITAR TANJUNG",
+      "new_code_store": "BLTTAN",
+      "no_code": "1278",
+      "latitude-longitude": "-8.1016102, 112.1515985",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 236,
+      "nama_ops": "TANGERANG DS PETIR",
+      "new_code_store": "TNGPET",
+      "no_code": "1282",
+      "latitude-longitude": "-6.187446955798856, 106.7154071020217",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 237,
+      "nama_ops": "PALANGKARAYA CILIK RIWUT",
+      "new_code_store": "PLKCIL",
+      "no_code": "1261",
+      "latitude-longitude": "-2.1852875, 113.8922031",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 238,
+      "nama_ops": "JEMBER PB SUDIRMAN",
+      "new_code_store": "JMRSUD",
+      "no_code": "1300",
+      "latitude-longitude": "-8.16323, 113.7067094",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 239,
+      "nama_ops": "KETAPANG R. SUPRAPTO",
+      "new_code_store": "KTPSUP",
+      "no_code": "1264",
+      "latitude-longitude": "-1.8371625, 109.9679531",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 240,
+      "nama_ops": "KENDAL PEMUDA",
+      "new_code_store": "KDLPEM",
+      "no_code": "1275",
+      "latitude-longitude": "-6.923875000000002, 110.2024671",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 241,
+      "nama_ops": "BONDOWOSO MASTRIP",
+      "new_code_store": "BDWMAS",
+      "no_code": "1259",
+      "latitude-longitude": "-7.936209601383656, 113.8131956392666",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 242,
+      "nama_ops": "KUNINGAN ARUJI KARTAWINATA",
+      "new_code_store": "KNGARU",
+      "no_code": "1283",
+      "latitude-longitude": "-6.978998403759769, 108.4862167180109",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 243,
+      "nama_ops": "REMBANG DR SUTOMO",
+      "new_code_store": "RBGSUT",
+      "no_code": "1293",
+      "latitude-longitude": "-6.707113841180583, 111.3435924053192",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 244,
+      "nama_ops": "PALANGKARAYA G. OBOS",
+      "new_code_store": "PLKOBO",
+      "no_code": "1273",
+      "latitude-longitude": "-2.2247125, 113.9037969",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 245,
+      "nama_ops": "SUMENEP TRUNOJOYO",
+      "new_code_store": "SMPTRU",
+      "no_code": "1271",
+      "latitude-longitude": "-7.013856488050622, 113.8582469163574",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 246,
+      "nama_ops": "BANYUWANGI DIPONEGORO",
+      "new_code_store": "BYWDIP",
+      "no_code": "1290",
+      "latitude-longitude": "-8.365872646264846, 114.1472478210926",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 247,
+      "nama_ops": "BEKASI KP CIKORONJO",
+      "new_code_store": "CKRCIK",
+      "no_code": "1284",
+      "latitude-longitude": "-6.406184, 107.094544",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 248,
+      "nama_ops": "BANJARBARU AHMAD YANI",
+      "new_code_store": "BJBAHM",
+      "no_code": "1256",
+      "latitude-longitude": "-3.442097, 114.847988",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 249,
+      "nama_ops": "BOGOR KP WARNASARI BARAT",
+      "new_code_store": "CBIWAR",
+      "no_code": "1287",
+      "latitude-longitude": "-6.570931, 106.625769",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 250,
+      "nama_ops": "BOYOLALI WONOSARI",
+      "new_code_store": "BYLWON",
+      "no_code": "1297",
+      "latitude-longitude": "-7.542156100000002, 110.6131617",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 251,
+      "nama_ops": "BEKASI KP BULU",
+      "new_code_store": "CKRBUL",
+      "no_code": "1294",
+      "latitude-longitude": "-6.247657, 107.041466",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 252,
+      "nama_ops": "BANJARBARU A. YANI KEL. KOMET",
+      "new_code_store": "BJBKOM",
+      "no_code": "1288",
+      "latitude-longitude": "-3.4431375, 114.8454531",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 253,
+      "nama_ops": "KARANGANYAR LAWU",
+      "new_code_store": "KRGLAW",
+      "no_code": "1252",
+      "latitude-longitude": "-7.600927439492862, 110.9636735916137",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 254,
+      "nama_ops": "SUKABUMI SILIWANGI",
+      "new_code_store": "SBMSIL",
+      "no_code": "1299",
+      "latitude-longitude": "-6.894208460630716, 106.7875488576668",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 255,
+      "nama_ops": "GROBOGAN R. SOEPRAPTO",
+      "new_code_store": "PWDSOE",
+      "no_code": "1292",
+      "latitude-longitude": "-7.093477999999999, 110.9135002",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 256,
+      "nama_ops": "BANYUWANGI DR. WAHIDIN",
+      "new_code_store": "BYWWAH",
+      "no_code": "1212",
+      "latitude-longitude": "-8.2132875, 114.3764531",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 257,
+      "nama_ops": "PANDEGLANG KADUMERAK",
+      "new_code_store": "PDGKAD",
+      "no_code": "1295",
+      "latitude-longitude": "-6.287668699999999, 106.1166295",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 258,
+      "nama_ops": "KUTAI TIMUR MARGO SANTOSO II",
+      "new_code_store": "SGTMAR",
+      "no_code": "1266",
+      "latitude-longitude": "0.5095798012829507, 117.5412875787253",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 259,
+      "nama_ops": "BEKASI HARAPAN INDAH",
+      "new_code_store": "CKRHAR",
+      "no_code": "1277",
+      "latitude-longitude": "-6.167902332258741, 106.97763289814674",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 260,
+      "nama_ops": "WAJO WR. SUPRATMAN",
+      "new_code_store": "SKGSUP",
+      "no_code": "1268",
+      "latitude-longitude": "-4.121113276296296, 120.0236759122344",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 261,
+      "nama_ops": "BALIKPAPAN SOEKARNO HATTA",
+      "new_code_store": "BPPSOE",
+      "no_code": "1301",
+      "latitude-longitude": "-1.208621, 116.870953",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 262,
+      "nama_ops": "MANADO LINGKUNGAN III",
+      "new_code_store": "MNDLIN",
+      "no_code": "1272",
+      "latitude-longitude": "1.504720936150923, 124.8429126664996",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 263,
+      "nama_ops": "GORONTALO NANI WARTABONE",
+      "new_code_store": "GTONAN",
+      "no_code": "1253",
+      "latitude-longitude": "0.5392047183345846, 123.0610661019404",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 264,
+      "nama_ops": "TANGERANG RAYA SERANG",
+      "new_code_store": "TGRSER",
+      "no_code": "1302",
+      "latitude-longitude": "-6.200967100000001, 106.4802633",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 265,
+      "nama_ops": "BREBES AHMAD YANI",
+      "new_code_store": "BBSAHM",
+      "no_code": "1306",
+      "latitude-longitude": "-6.872071, 109.0449497",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 266,
+      "nama_ops": "SERANG JEND. SUDIRMAN",
+      "new_code_store": "SRGSUD",
+      "no_code": "1217",
+      "latitude-longitude": "-6.1211125, 106.1858594",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 267,
+      "nama_ops": "SRAGEN SUKOWATI",
+      "new_code_store": "SGNSUK",
+      "no_code": "1311",
+      "latitude-longitude": "-7.421462500000001, 111.0342344",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 268,
+      "nama_ops": "MANADO KO MEGASURYA",
+      "new_code_store": "MNDMEG",
+      "no_code": "1291",
+      "latitude-longitude": "1.4808735, 124.8335189",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 269,
+      "nama_ops": "LEBAK RAYA PANDEGLANG",
+      "new_code_store": "RKBPAN",
+      "no_code": "1304",
+      "latitude-longitude": "-6.3481271, 106.2444884",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 270,
+      "nama_ops": "BOGOR KP KABASIRAN",
+      "new_code_store": "CBIKAB",
+      "no_code": "1285",
+      "latitude-longitude": "-6.3550014, 106.5795768",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 271,
+      "nama_ops": "GARUT BLOK SUMBER SARI",
+      "new_code_store": "GRTSUM",
+      "no_code": "1310",
+      "latitude-longitude": "-7.218873736907592, 107.9104547119597",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 272,
+      "nama_ops": "HULU SUNGAI TENGAH MURAKARTA",
+      "new_code_store": "BRBMUR",
+      "no_code": "1305",
+      "latitude-longitude": "-2.5923539, 115.3716323",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 273,
+      "nama_ops": "MINAHASA LINGKUNGAN II",
+      "new_code_store": "TNNLIN",
+      "no_code": "1303",
+      "latitude-longitude": "1.310586218841458, 124.91433510985138",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 274,
+      "nama_ops": "GORONTALO AR. JHON KATILI",
+      "new_code_store": "GTOJHO",
+      "no_code": "1250",
+      "latitude-longitude": "0.5712343999999999, 123.0576163",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 275,
+      "nama_ops": "SUKOHARJO SLAMET RIYADI",
+      "new_code_store": "SKHSLA",
+      "no_code": "1315",
+      "latitude-longitude": "-7.690187499999999, 110.8465156",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 276,
+      "nama_ops": "SAMPANG JAKGUNG SUPRAPTO",
+      "new_code_store": "SPGSUP",
+      "no_code": "1318",
+      "latitude-longitude": "-7.184054335959622, 113.2356182477277",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 277,
+      "nama_ops": "PALU RE MARTADINATA",
+      "new_code_store": "PALMAR",
+      "no_code": "1308",
+      "latitude-longitude": "-0.847939, 119.8827337",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 278,
+      "nama_ops": "KOTAMOBAGU ADAMPE DOLOT",
+      "new_code_store": "KTGADA",
+      "no_code": "1317",
+      "latitude-longitude": "0.7315995999999999, 124.2999085",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 279,
+      "nama_ops": "SUKABUMI GG. ARUMANIS",
+      "new_code_store": "SKBARU",
+      "no_code": "1307",
+      "latitude-longitude": "-6.924986081078978, 106.93354223669076",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 280,
+      "nama_ops": "BEKASI RAYA NAROGONG",
+      "new_code_store": "BKSNAR",
+      "no_code": "1309",
+      "latitude-longitude": "-6.323493549487789, 106.9844073057174",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 281,
+      "nama_ops": "TABALONG A YANI",
+      "new_code_store": "TJGAHM",
+      "no_code": "1319",
+      "latitude-longitude": "-2.1768662, 115.4302161",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 282,
+      "nama_ops": "BITUNG BABE PALAR",
+      "new_code_store": "BITBAB",
+      "no_code": "1312",
+      "latitude-longitude": "1.4444281, 125.1719561",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 283,
+      "nama_ops": "BANJARMASIN AHMAD YANI",
+      "new_code_store": "BJMAHM",
+      "no_code": "1270",
+      "latitude-longitude": "-3.3264125, 114.6057031",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 284,
+      "nama_ops": "KOLAKA PEMUDA",
+      "new_code_store": "KKAPEM",
+      "no_code": "1313",
+      "latitude-longitude": "-4.066664462114358, 121.6204252839088",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 285,
+      "nama_ops": "SAMARINDA KESEJAHTERAAN",
+      "new_code_store": "SMRKES",
+      "no_code": "1286",
+      "latitude-longitude": "-0.4603007, 117.1875388",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 286,
+      "nama_ops": "BEKASI BOSIH RAYA",
+      "new_code_store": "CKRBOS",
+      "no_code": "1327",
+      "latitude-longitude": "-6.257137264189486, 107.0853652634838",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 287,
+      "nama_ops": "GORONTALO AHMAD YANI",
+      "new_code_store": "GTOAHM",
+      "no_code": "1320",
+      "latitude-longitude": "0.6206579999999999, 122.976384",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 288,
+      "nama_ops": "SERANG KP. SAYABULU",
+      "new_code_store": "SRGSAY",
+      "no_code": "1321",
+      "latitude-longitude": "-6.125987100000001, 106.1540149",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 289,
+      "nama_ops": "TANGERANG BALARAJA",
+      "new_code_store": "TGRBAL",
+      "no_code": "1326",
+      "latitude-longitude": "-6.1958704, 106.4584811",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 290,
+      "nama_ops": "MOJOKERTO PEMUDA",
+      "new_code_store": "MJKPEM",
+      "no_code": "1325",
+      "latitude-longitude": "-7.511588084688398, 112.5592329135649",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 291,
+      "nama_ops": "DEMAK SULTAN HADIWIJAYA",
+      "new_code_store": "DMKHAD",
+      "no_code": "1330",
+      "latitude-longitude": "-6.8951315, 110.6280152",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 292,
+      "nama_ops": "PANGANDARAN MERDEKA",
+      "new_code_store": "PRIMER",
+      "no_code": "1322",
+      "latitude-longitude": "-7.6826528, 108.6493936",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 293,
+      "nama_ops": "BERAU H ISA III",
+      "new_code_store": "TNRISA",
+      "no_code": "1316",
+      "latitude-longitude": "2.1471449, 117.4980659",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 294,
+      "nama_ops": "SUKABUMI OTISTA",
+      "new_code_store": "SBMOTI",
+      "no_code": "1335",
+      "latitude-longitude": "-6.9915737, 106.5566168",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 295,
+      "nama_ops": "KENDARI WATU WATU",
+      "new_code_store": "KDIWAT",
+      "no_code": "1328",
+      "latitude-longitude": "-3.9665528, 122.5366779",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 296,
+      "nama_ops": "PURWOREJO RAYA A YANI",
+      "new_code_store": "PWRAHM",
+      "no_code": "1324",
+      "latitude-longitude": "-7.7130512, 110.0170208",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 297,
+      "nama_ops": "SERANG RAYA SERANG JAKARTA",
+      "new_code_store": "SRGSER",
+      "no_code": "1331",
+      "latitude-longitude": "-6.1252375, 106.2306094",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 298,
+      "nama_ops": "CIANJUR KP PASIR KAWUNG",
+      "new_code_store": "CJRPAS",
+      "no_code": "1333",
+      "latitude-longitude": "-6.8136907, 107.2477383",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 299,
+      "nama_ops": "SIDENRENG RAPPANG J. SUDIRMAN",
+      "new_code_store": "SDRSUD",
+      "no_code": "1334",
+      "latitude-longitude": "-3.9195155, 119.7838987",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 300,
+      "nama_ops": "MANADO A.A. MARAMIS",
+      "new_code_store": "MNDMAR",
+      "no_code": "1281",
+      "latitude-longitude": "1.4808735, 124.8335189",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 301,
+      "nama_ops": "PINRANG KP ULU TEDONG",
+      "new_code_store": "PINULU",
+      "no_code": "1323",
+      "latitude-longitude": "-3.8124375, 119.6523125",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 302,
+      "nama_ops": "KARAWANG RAYA CIMALAYA",
+      "new_code_store": "KWGCIL",
+      "no_code": "1337",
+      "latitude-longitude": "-6.250201096827801, 107.5839002620001",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 303,
+      "nama_ops": "PONTIANAK KHATULISTIWA",
+      "new_code_store": "PTKKHA",
+      "no_code": "1340",
+      "latitude-longitude": "-0.0003286, 109.3236574",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 304,
+      "nama_ops": "POLEWALI MANDAR JEND A YANI",
+      "new_code_store": "PLWAHM",
+      "no_code": "1336",
+      "latitude-longitude": "-3.4321357, 119.3460218",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 305,
+      "nama_ops": "JEMBER HAYAM WURUK",
+      "new_code_store": "JMRHAY",
+      "no_code": "1349",
+      "latitude-longitude": "-8.183657293630114, 113.6688648638312",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 306,
+      "nama_ops": "TANGERANG KEBON CAU",
+      "new_code_store": "TNGKEB",
+      "no_code": "1329",
+      "latitude-longitude": "-6.2038375, 106.5723594",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 307,
+      "nama_ops": "MINAHASA UTARA ARNOLD M",
+      "new_code_store": "ARMARN",
+      "no_code": "1342",
+      "latitude-longitude": "1.4222437243406068, 124.98520770249603",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 308,
+      "nama_ops": "TAPIN BRIDGEN HASAN BASRI",
+      "new_code_store": "RTAHAS",
+      "no_code": "1338",
+      "latitude-longitude": "-2.9305751, 115.1588417",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 309,
+      "nama_ops": "CILEGON RAYA SERANG CILEGON",
+      "new_code_store": "CLGSER",
+      "no_code": "1346",
+      "latitude-longitude": "-6.031416699999999, 106.0791698",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 310,
+      "nama_ops": "KAPUAS TAMBUN BUNGAI",
+      "new_code_store": "KLKTAM",
+      "no_code": "1339",
+      "latitude-longitude": "-3.0029559, 114.3910099",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 311,
+      "nama_ops": "TARAKAN MULAWARMAN",
+      "new_code_store": "TARMUL",
+      "no_code": "1347",
+      "latitude-longitude": "3.310481528641155, 117.5826328820384",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 312,
+      "nama_ops": "TANGERANG RAYA MAUK",
+      "new_code_store": "TGRMAU",
+      "no_code": "1350",
+      "latitude-longitude": "-6.1106506, 106.5703222",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 313,
+      "nama_ops": "TANAH BUMBU PROPINSI",
+      "new_code_store": "BLNPRO",
+      "no_code": "1348",
+      "latitude-longitude": "-3.7795865, 115.3962686",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 314,
+      "nama_ops": "BEKASI RAYA BABELAN",
+      "new_code_store": "CKRBAB",
+      "no_code": "1343",
+      "latitude-longitude": "-6.174349599999999, 107.0447037",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 315,
+      "nama_ops": "BOGOR BOJONG GEDE",
+      "new_code_store": "CBIBOJ",
+      "no_code": "1344",
+      "latitude-longitude": "-6.459437488239563, 106.7975527909054",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 316,
+      "nama_ops": "SAMBAS GUSTI HAMZAH",
+      "new_code_store": "SBSHAM",
+      "no_code": "1341",
+      "latitude-longitude": "1.3625917, 109.3026152",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 317,
+      "nama_ops": "DEPOK LIMO RAYA",
+      "new_code_store": "DPKLIM",
+      "no_code": "1345",
+      "latitude-longitude": "-6.3520264, 106.7765143",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 318,
+      "nama_ops": "TULUNGAGUNG RAYA BLITAR",
+      "new_code_store": "TLGBLI",
+      "no_code": "1351",
+      "latitude-longitude": "-8.1044625, 112.0179531",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 319,
+      "nama_ops": "SUBANG RAYA ION MARTASASMITA",
+      "new_code_store": "SNGION",
+      "no_code": "1352",
+      "latitude-longitude": "-6.296681219550237, 107.82073381681866",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 320,
+      "nama_ops": "BANDUNG KP TABRIK",
+      "new_code_store": "SORTAB",
+      "no_code": "1353",
+      "latitude-longitude": "-6.966589099999999, 107.8198039",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 321,
+      "nama_ops": "TOMOHON RAYA TOMOHON",
+      "new_code_store": "TMHTOM",
+      "no_code": "1354",
+      "latitude-longitude": "1.3282259, 124.8386111",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 322,
+      "nama_ops": "SERANG PARIGI",
+      "new_code_store": "SRGPAR",
+      "no_code": "1355",
+      "latitude-longitude": "-6.207570758562882, 106.3604851463983",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 323,
+      "nama_ops": "KUTAI KARTANEGARA KH A MUKSIN",
+      "new_code_store": "TRGAKH",
+      "no_code": "1360",
+      "latitude-longitude": "-0.42906937943131307, 116.99434278280204",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 324,
+      "nama_ops": "PASURUAN KALITENGAH BARU",
+      "new_code_store": "PSRKAL",
+      "no_code": "1358",
+      "latitude-longitude": "-7.662693743,112.6983764",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 325,
+      "nama_ops": "BONE PEPAYA",
+      "new_code_store": "WTPPEP",
+      "no_code": "1363",
+      "latitude-longitude": "-4.547857234901796, 120.31736321057565",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 326,
+      "nama_ops": "MIMIKA CENDRAWASIH",
+      "new_code_store": "TIMCEN",
+      "no_code": "1364",
+      "latitude-longitude": "-4.541392204,136.8810286",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 327,
+      "nama_ops": "TANAH LAUT BALIREJO",
+      "new_code_store": "PLIBAL",
+      "no_code": "1361",
+      "latitude-longitude": "-3.793603683,114.7814941",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 328,
+      "nama_ops": "JAYAPURA RAYA SENTANI",
+      "new_code_store": "JAPSEN",
+      "no_code": "1367",
+      "latitude-longitude": "-2.611099981,140.6634253",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 329,
+      "nama_ops": "HULU SUNGAI SELATAN SUDIRMAN",
+      "new_code_store": "KGNSUD",
+      "no_code": "1370",
+      "latitude-longitude": "-2.791154629,115.2634531",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 330,
+      "nama_ops": "SORONG NANGKA",
+      "new_code_store": "AMSNAN",
+      "no_code": "1369",
+      "latitude-longitude": "-0.9571175246,131.3258963",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 331,
+      "nama_ops": "BANDUNG SOEKARNO KEL. SEKEJATI",
+      "new_code_store": "BDGSEK",
+      "no_code": "1365",
+      "latitude-longitude": "-6.939575225,107.6617697",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 332,
+      "nama_ops": "SURAKARTA YOSODIPURO",
+      "new_code_store": "SKTYOS",
+      "no_code": "1366",
+      "latitude-longitude": "-7.563343604,110.8155416",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 333,
+      "nama_ops": "WONOSOBO AHMAD YANI",
+      "new_code_store": "WSBAHM",
+      "no_code": "1374",
+      "latitude-longitude": "-7.371028316223258, 109.90067441839622",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 334,
+      "nama_ops": "JAKPUS KRAMAT RAYA",
+      "new_code_store": "TNAKRA",
+      "no_code": "1373",
+      "latitude-longitude": "-6.183823806240829, 106.84317225092288",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 335,
+      "nama_ops": "TANGERANG PEMDA",
+      "new_code_store": "TGRPEM",
+      "no_code": "1376",
+      "latitude-longitude": "-6.256990441869996, 106.48639349325266",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 336,
+      "nama_ops": "AMBON RIJALI",
+      "new_code_store": "AMBRIJ",
+      "no_code": "1372",
+      "latitude-longitude": "-3.6956159499406183, 128.187604279758",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 337,
+      "nama_ops": "PURWAKARTA RAYA SADANG SUBANG",
+      "new_code_store": "PWKSAD",
+      "no_code": "1380",
+      "latitude-longitude": "-6.509865068223473, 107.4626006",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 338,
+      "nama_ops": "GARUT PEMBANGUNAN",
+      "new_code_store": "GRTPEM",
+      "no_code": "1379",
+      "latitude-longitude": "-7.201718683571081, 107.88695533558243",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 339,
+      "nama_ops": "BOGOR RAYA PSR LAMA JONGGOL",
+      "new_code_store": "CBIPAS",
+      "no_code": "1378",
+      "latitude-longitude": "-6.4677345440978975, 107.06507503558244",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 340,
+      "nama_ops": "BULUNGAN SENGKAWIT",
+      "new_code_store": "TJSSEN",
+      "no_code": "1375",
+      "latitude-longitude": "2.851541170373282, 117.37744389325741",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 341,
+      "nama_ops": "BEKASI DELTAMAS",
+      "new_code_store": "CKRDEL",
+      "no_code": "1371",
+      "latitude-longitude": "-6.366118556,107.1789728",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 342,
+      "nama_ops": "POSO P. KALIMANTAN",
+      "new_code_store": "PSOKAL",
+      "no_code": "1381",
+      "latitude-longitude": "-1.3879824579638451, 120.7577490886699",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 343,
+      "nama_ops": "KARAWANG WARUDOYONG UTARA",
+      "new_code_store": "KWGWAR",
+      "no_code": "1383",
+      "latitude-longitude": "-6.156251726841039, 107.30151554232816",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 344,
+      "nama_ops": "MADIUN P. SUDIRMAN",
+      "new_code_store": "MJYSUD",
+      "no_code": "1384",
+      "latitude-longitude": "-7.548215299418936, 111.66125884232818",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 346,
+      "nama_ops": "TANGERANG RAYA KELAPA DUA",
+      "new_code_store": "TGRKEL",
+      "no_code": "1386",
+      "latitude-longitude": "",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 347,
+      "nama_ops": "TEGAL SUGIONO KOLONEL",
+      "new_code_store": "TGLSUG",
+      "no_code": "1385",
+      "latitude-longitude": "",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 348,
+      "nama_ops": "TANGERANG CISAUK LAPAN",
+      "new_code_store": "TGRCIS",
+      "no_code": "1392",
+      "latitude-longitude": "",
+      "created_at": null,
+      "updated_at": null
+    },
+    {
+      "id": 349,
+      "nama_ops": "PASURUAN A YANI",
+      "new_code_store": "PSRAHM",
+      "no_code": "1387",
+      "latitude-longitude": "-7.59773160945651, 112.78114777116396",
+      "created_at": null,
+      "updated_at": null
+    }
+  ]
+}

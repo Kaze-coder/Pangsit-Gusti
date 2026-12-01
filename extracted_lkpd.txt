@@ -1,0 +1,271 @@
+=== PAGE 1 ===
+LKPD UI/UX Mobile — Kelas XII (PPLG/RPL) • Budidaya Lele 
+LKPD UI/UX MOBILE — KELAS XII (PPLG/RPL) 
+FIELD RESEARCH & MOBILE APP DESIGN 
+Mini Project: User Experience Research to High-Fidelity Interactive Prototype 
+SMK PUSKOM / PPLG 
+Modul Pembelajaran Praktik 
+ 
+MISSION: SOLVE A REAL PROBLEM 
+Kalian bukan hanya seorang UI Designer. Kalian berperan sebagai UX Researcher sekaligus UI/UX 
+Designer. Temukan masalah nyata di lapangan. Dengarkan pengguna, amati perilakunya, kumpulkan 
+data, dan analisis secara objektif. Dilarang keras menentukan solusi/aplikasi sebelum melakukan 
+penelitian. Setiap keputusan desain harus berlandaskan fakta lapangan! 
+BENTUK TUGAS Kelompok (3–5 Siswa) 
+ALOKASI WAKTU 4–6 Pertemuan 
+TOOLS UTAMA Figma, FigJam, G-Docs 
+METODE Design Thinking / HCD 
+  
+Nama Kelompok: Azzatul Bouquet (UMKM Buket Custom) 
+Anggota: 1. Raditya Bagus Hardana   2. Nayara Weka Kanahaya   3. Zharani Febiani 
+  
+DESKRIPSI PROYEK 
+Lakukan penelitian langsung di lokasi riil (Kantin, Perpus, Parkiran, UMKM, Laundry, Bengkel, BKK, 
+Service Center) untuk menemukan pain points pengguna secara nyata. 
+Tantangan Utama: Dilarang menentukan ide aplikasi sebelum proses Observasi & Wawancara 
+selesai! 
+TUJUAN PEMBELAJARAN 
+• Melakukan field research, observasi, & wawancara riil. 
+• Menyusun Problem Statement & User Persona berbasis data. 
+• Merancang User Flow, Wireframe, & Design System. 
+• Membuat High-Fidelity Interactive Prototype di Figma. 
+• Melakukan Usability Testing & Iterasi Desain. 
+ATURAN FIELD RESEARCH & BUKTI FISIK 
+Ketentuan Wajib Lapangan: Minimal 1 Lokasi • 5 Responden Pengguna • 1 Stakeholder/Informan 
+Utama • Observasi 30–60 Menit • Minimal 5 Pertanyaan Wawancara Terstruktur. 
+Checklist Kelengkapan Berkas Riset (Wajib Dilampirkan): 
+☑  Foto Lokasi Penelitian ☑  Foto Kegiatan Observasi ☑  Catatan Observasi Lapangan 
+☑  Transkrip Hasil Wawancara ☑  Foto Responden (Izin/Etika) ☑  Raw Data Hasil Penelitian 
+  
+*Catatan Etika: Hormati privasi responden. Dilarang memotret wajah/data pribadi tanpa izin lisan/tertulis. 
+
+=== PAGE 2 ===
+LKPD UI/UX Mobile — Kelas XII (PPLG/RPL) • Budidaya Lele 
+TAHAP 1 — MENENTUKAN LOKASI PENELITIAN 
+Pilih 1 lokasi potensial yang memiliki permasalahan alur/pelayanan nyata: 
+Calon Lokasi Masalah yang Diduga Awal (Hipotesis) Lokasi & Alasan Pilihan Kelompok 
+UMKM Buket Custom 
+"Azzatul Bouquet" 
+Pesan custom via WA lama, harga 
+tidak transparan, antrean rawan 
+selip, verifikasi bayar & stok bahan 
+masih manual. 
+Lokasi: Azzatul Bouquet, Klapa 
+Nunggal, Cileungsi — Bogor. 
+Alasan: UMKM aktif permintaan tinggi, 
+seluruh alur masih manual. 
+  
+*Pilihlah lokasi yang mudah diakses oleh anggota kelompok demi kelancaran pengumpulan data. 
+TAHAP 2 — OBSERVASI LAPANGAN & CATATAN DETEKTIF UX 
+Waktu Observasi Lokasi Spesifik Observer 
+19 November 2026 (60 
+Menit) 
+Toko Azzatul Bouquet, Klapa Nunggal, 
+Cileungsi 
+Raditya B. H., Nayara W. K., 
+Zharani F. 
+  
+Aspek Pengamatan Hasil Pengamatan Lapangan (Fakta Objektif) 
+Aktivitas & Proses Pengguna 
+Pelanggan chat WA (+62 881-0249-11087), pilih jenis buket (Snack, 
+Uang, Foto, Bunga, Mix), warna wrapping & ucapan, lalu tunggu Owner 
+menghitung harga. 
+Kesulitan / Masalah Terlihat 
+Pembeli sering bongkar-pasang isi buket karena harga belum terlihat. 
+Owner harus berhenti merangkai untuk balas chat & hitung di 
+kalkulator. 
+Waktu yang Dibutuhkan Proses Konsultasi harga via chat ±15–35 menit; proses merangkai fisik ±30–60 menit per buket. 
+Sistem / Teknologi Saat Ini WhatsApp untuk konsultasi & bukti bayar, kalkulator HP untuk harga/HPP, dan buku catatan/ingatan untuk antrean & stok. 
+Kesalahan yang Sering Terjadi Chat pesanan lunas tertumpuk chat tanya-tanya (tidak FIFO), teks kartu ucapan terselip, dan kertas wrapping/snack habis mendadak. 
+Peluang Perbaikan Alur Kerja Web kustomisasi buket dengan harga real-time, pembayaran QRIS otomatis ke antrean FIFO, serta portal admin stok & HPP. 
+  
+TUGAS DETEKTIF UX — IDENTIFIKASI PERILAKU PENGGUNA 
+Catat minimal 5 perilaku nyata yang Anda amati di lapangan (Contoh: "Pengunjung harus bertanya 
+berulang kali mengenai ketersediaan menu"): 
+No Perilaku Teramati (Behavior) Dugaan Masalah Utama (Underlying Issue) 
+1 Pembeli berulang kali tanya selisih harga tambah/kurang snack di WA Tidak ada simulasi harga real-time sesuai budget 
+2 Pembeli minta foto warna kertas wrapping satu per satu di chat Belum ada katalog visual warna wrapping, pita & add-on 
+3 Owner buka-tutup chat WA panjang sambil merangkai buket Detail isi, ucapan & jadwal tersebar di riwayat chat 
+4 Chat tanya-tanya bercampur dengan pembeli yang sudah bayar lunas Belum ada pemisahan antrean produksi FIFO otomatis 
+5 Kertas cellophane warna favorit / snack habis saat akan merangkai Stok tidak terpotong otomatis & belum ada peringatan menipis 
+  
+Pertanyaan Analisis: Perilaku nomor berapa yang paling krusial menunjukkan adanya kendala 
+serius? Mengapa? 
+
+=== PAGE 3 ===
+LKPD UI/UX Mobile — Kelas XII (PPLG/RPL) • Budidaya Lele 
+Jawaban: Perilaku nomor 1 dan 4 paling krusial karena ketidakpastian harga membuat pembeli lama 
+memutuskan pesanan, sedangkan pesanan lunas yang tertumpuk chat baru membuat antrean tidak 
+FIFO. 
+TAHAP 3 — WAWANCARA PENGGUNA & MATRIKS HASIL WAWANCARA 
+Hasil wawancara langsung bersama Stakeholder Utama (Owner Azzatul Bouquet): 
+Responden Masalah Utama Kebutuhan Nyata Keluhan Terbesar Harapan Solusi 
+Stakeholder 
+(Owner 
+Azzatul 
+Bouquet) 
+Kewalahan 
+merangkai sambil 
+hitung harga di 
+chat, urutkan 
+antrean & cek stok 
+Antrean FIFO 
+khusus pesanan 
+lunas, kontrol stok 
+bahan & rekap 
+HPP otomatis 
+Pesanan belum 
+bayar campur di 
+catatan; kertas & 
+snack sering 
+habis mendadak 
+Web kustomisasi harga 
+otomatis, bayar QRIS, dan 
+portal admin antrean & stok 
+  
+TAHAP 4 — TEMUKAN POLA DATA 
+Pola Temuan Kelompok: 
+1. Konsultasi isi buket, hitung harga, dan rekap ucapan masih 100% manual di chat WA. 
+2. Pembeli kesulitan menyesuaikan isi buket custom dengan budget karena tidak ada harga real-time. 
+3. Antrean lunas bercampur chat tanya-tanya dan stok kertas/snack sering habis mendadak. 
+Data Pendukung Stat: "Berdasarkan observasi 60 menit & wawancara Owner Azzatul Bouquet, 
+konsultasi chat memakan ±15–35 menit dan 100% antrean serta stok masih dicatat manual." 
+TAHAP 5 — PAIN POINTS PENGGUNA 
+No Pain Point Bukti Riset Lapangan 
+1 Pembeli tidak bisa hitung harga buket custom sesuai budget Konsultasi tambah/kurang isi via chat memakan ±15–35 menit 
+2 Antrean pesanan lunas & kartu ucapan rawan terselip di chat WA "Saat ramai, chat tanya-tanya sering menumpuk chat yang sudah lunas" — Owner 
+3 Stok bahan habis mendadak & hitung HPP/laba masih manual "Baru sadar kertas favorit habis pas mau bungkus, hitung laba manual" — Owner 
+  
+TAHAP 6 — PROBLEM STATEMENT 
+Format: [User] membutuhkan [Kebutuhan Spesifik] karena [Masalah Utamanya]. 
+Pelanggan dan Owner Azzatul Bouquet membutuhkan web kustomisasi buket dengan hitung harga 
+real-time, pembayaran QRIS otomatis, antrean FIFO, serta dasbor stok bahan karena proses manual 
+via chat WA lambat dan rawan selip. 
+TAHAP 7 — USER PERSONA (BERBASIS DATA RIIL) 
+     Nama Alya Rahmawati Usia 18 Tahun 
+Pekerjaan Siswi SMK / Pembeli Buket Goals 
+• Rangkai buket custom sambil 
+lihat total harga langsung. 
+• Pilih warna wrapping & isi kartu 
+ucapan dengan rapi. 
+• Bayar praktis via QRIS dan 
+langsung dapat nomor antrean. 
+
+=== PAGE 4 ===
+LKPD UI/UX Mobile — Kelas XII (PPLG/RPL) • Budidaya Lele 
+Quote Key 
+"Pengennya bisa pilih isi buket & 
+warna kertas sendiri sambil 
+langsung lihat total harganya, lalu 
+tinggal scan QRIS." 
+Pain Points 
+• Menunggu balasan chat lama 
+hanya untuk tanya harga. 
+• Bingung pilih warna wrapping 
+tanpa katalog visual. 
+• Khawatir pesanan & kartu ucapan 
+terselip di chat WA. 
+  
+TAHAP 8 — USER JOURNEY MAP (EKSISTING) 
+Tahapan Aktivitas Pengguna Perasaan (😃/😐/😡) Masalah Terjadi 
+1. Pre-Process Cari kontak WA Azzatul Bouquet, tanya daftar harga & contoh buket.        Belum ada katalog terpusat dengan harga per komponen. 
+2. Main Process 
+Tanya-jawab ganti isi & warna 
+wrapping di WA, kirim ucapan & 
+bukti bayar. 
+       /        
+Hitung harga lama, ucapan 
+rawan selip, cek bayar 
+manual. 
+3. Post-Process Menunggu buket selesai dirangkai lalu ambil di toko / kirim kurir.        /        Tidak tahu urutan antrean; bahan bisa habis di tengah produksi. 
+  
+TAHAP 9 — IDE SOLUSI 
+Solusi 1 Solusi 2 Solusi Terpilih 
+Web katalog statis dengan form 
+sederhana yang meneruskan teks 
+ke chat WA. 
+Web kalkulator internal khusus 
+Owner untuk hitung HPP & catat 
+stok manual. 
+Web App "Azzatul Bouquet": 
+Studio Rangkai Custom real-time, 
+Checkout QRIS, & Portal Admin 
+FIFO, Stok, dan HPP. 
+  
+TAHAP 10 — PRIORITAS FITUR (MoSCoW) 
+Fitur Aplikasi Masalah Ter-Solve Prioritas 
+Studio Rangkai Custom 4-Tahap & 
+Harga Real-Time 
+Pilih kategori, isi, wrapping & ucapan sesuai 
+budget Must Have 
+Pembayaran Satu Pintu QRIS Otomatis 
+(Midtrans) 
+Verifikasi bayar instan & pisahkan pesanan 
+lunas Must Have 
+Antrean Produksi FIFO Khusus 
+Pesanan Lunas 
+Urutan pengerjaan adil sesuai waktu 
+pelunasan Must Have 
+Portal Admin Stok Auto-BOM, Opname 
+& Bahan Custom 
+Potong stok otomatis, cek opname & tambah 
+item custom Must Have 
+Upload Foto Referensi + Simulasi 
+Warna Live 
+Pesan dari foto contoh & lihat pratinjau warna 
+wrapping Should Have 
+Laporan Keuangan, Pengeluaran & 
+HPP Otomatis 
+Pantau omzet lunas, HPP bahan, dan laba 
+bersih Should Have 
+  
+TAHAP 11 & 12 — USER FLOW & WIREFRAME 
+Main Flow: Buka web Azzatul Bouquet → Rangkai Buket → Pilih kategori & isi buket (harga real-time) 
+→ Pilih wrapping, pita & kartu ucapan → Checkout & scan QRIS → Lunas & masuk Antrean FIFO. 
+Alternative Flow: Rangkai Buket → Upload Foto Referensi + catatan → Pilih wrapping & kartu ucapan 
+→ Checkout QRIS → Admin Azzatul Bouquet memproses di Portal Admin & stok terpotong otomatis. 
+
+=== PAGE 5 ===
+LKPD UI/UX Mobile — Kelas XII (PPLG/RPL) • Budidaya Lele 
+Checklist Wireframe (Min 8 Screen): 
+☑  Splash & Auth ☑  Home Main 
+☑  Search / Catalog ☑  Detail Screen 
+☑  Form / Action ☑  Confirmation 
+☑  Status / Profile ☑  History / Success 
+  
+TAHAP 13 & 14 — UI & PROTOTYPE SETUP 
+Design System Colors: 
+Primary Secondary Background 
+#1F1C1B (Espresso) & #B85D38 
+(Terracotta) 
+#F3ECE0 (Warm Sand) & 
+#E0A33A (Ochre Gold) 
+#FAF6EE (Warm Cream) & 
+#FFFFFF (White) 
+  
+Micro-Interactions Wajib: 
+Total harga & ringkasan item berubah real-time saat isi buket/wrapping diubah, pratinjau warna 
+langsung tampil, dan status bayar QRIS otomatis masuk Antrean FIFO begitu lunas. 
+TAHAP 15 & 16 — USABILITY TESTING & ITERASI DESAIN 
+Kembali ke lapangan & uji prototype kepada minimal 3 pengguna asli dengan tugas nyata (Task 
+Scenario): 
+Responden Status Task Kendala UX yang Ditemukan Rencana Iterasi (Before → After) 
+User 1 (Asli) ☑  Sukses   ☐ Gagal Bingung kembali dari mode Upload Referensi & warna belum tergambar live. Tambah tombol kembali yang jelas & toggle Simulasi Warna Live. 
+User 2 (Asli) ☑  Sukses   ☐ Gagal Refresh halaman invoice QRIS sempat reset form & tombol Cetak Nota macet. Perbaiki persistensi invoice QRIS, tombol Cetak Nota, & kirim WA tab baru. 
+User 3 (Owner) ☑  Sukses   ☐ Gagal Pesanan belum bayar masuk antrean & sidebar admin ikut tergulir. Terapkan antrean FIFO khusus lunas, Sticky Sidebar, & CRUD bahan custom. 
+  
+RUBRIK PENILAIAN (100%) 
+TAHAP W & X — Laporan UX Case Study & Presentasi 
+Susun UX Case Study PDF/Figma dengan urutan: Cover → Background → Research → Findings → 
+Persona & Journey → Flow → Wireframe → UI System → Prototype → UT Result → Before/After 
+Iteration. 
+Urutan Presentasi Final (10–15 Menit): 
+Masalah → Field Research → Temuan → Solusi → Demo Prototype → Hasil Testing → Iterasi. 
+Komponen Penilaian Bobot 
+Field Research & Dokumentasi Riset Lapangan 20% 
+Wawancara, Data Pengguna, & Analisis Masalah 20% 
+User Persona, Journey, & User Flow 15% 
+Wireframe, UI Design System, & Interactive Prototype 30% 
+Usability Testing, Iterasi, & Presentasi Case Study 15% 
+  
+
